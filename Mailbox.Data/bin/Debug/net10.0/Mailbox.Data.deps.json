@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Mailbox.Data/1.0.0": {
+        "runtime": {
+          "Mailbox.Data.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mailbox.Data/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E880880-C013-4DC0-AFEB-F978E38D5E48}|Mailbox.Data\\Mailbox.Data.csproj|c:\\users\\korisnik\\source\\repos\\mailbox\\mailbox.data\\mailboxdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E880880-C013-4DC0-AFEB-F978E38D5E48}|Mailbox.Data\\Mailbox.Data.csproj|solutionrelative:mailbox.data\\mailboxdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E880880-C013-4DC0-AFEB-F978E38D5E48}|Mailbox.Data\\Mailbox.Data.csproj|c:\\users\\korisnik\\source\\repos\\mailbox\\mailbox.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E880880-C013-4DC0-AFEB-F978E38D5E48}|Mailbox.Data\\Mailbox.Data.csproj|solutionrelative:mailbox.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23141B56-A21C-4772-B3DB-67FED983214E}|Mailbox.Presentation\\Mailbox.Presentation.csproj|c:\\users\\korisnik\\source\\repos\\mailbox\\mailbox.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23141B56-A21C-4772-B3DB-67FED983214E}|Mailbox.Presentation\\Mailbox.Presentation.csproj|solutionrelative:mailbox.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23141B56-A21C-4772-B3DB-67FED983214E}|Mailbox.Presentation\\Mailbox.Presentation.csproj|c:\\users\\korisnik\\source\\repos\\mailbox\\mailbox.presentation\\mailbox.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{23141B56-A21C-4772-B3DB-67FED983214E}|Mailbox.Presentation\\Mailbox.Presentation.csproj|solutionrelative:mailbox.presentation\\mailbox.presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C8E3B7-A80D-454A-ABED-32FCA552C47A}|Mailbox.Domain\\Mailbox.Domain.csproj|c:\\users\\korisnik\\source\\repos\\mailbox\\mailbox.domain\\mailbox.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{54C8E3B7-A80D-454A-ABED-32FCA552C47A}|Mailbox.Domain\\Mailbox.Domain.csproj|solutionrelative:mailbox.domain\\mailbox.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C8E3B7-A80D-454A-ABED-32FCA552C47A}|Mailbox.Domain\\Mailbox.Domain.csproj|c:\\users\\korisnik\\source\\repos\\mailbox\\mailbox.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C8E3B7-A80D-454A-ABED-32FCA552C47A}|Mailbox.Domain\\Mailbox.Domain.csproj|solutionrelative:mailbox.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23141B56-A21C-4772-B3DB-67FED983214E}|Mailbox.Presentation\\Mailbox.Presentation.csproj|c:\\users\\korisnik\\source\\repos\\mailbox\\mailbox.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23141B56-A21C-4772-B3DB-67FED983214E}|Mailbox.Presentation\\Mailbox.Presentation.csproj|solutionrelative:mailbox.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MailboxDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Data\\MailboxDbContext.cs",
+              "RelativeDocumentMoniker": "Mailbox.Data\\MailboxDbContext.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Data\\MailboxDbContext.cs",
+              "RelativeToolTip": "Mailbox.Data\\MailboxDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T21:07:12.951Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "Mailbox.Presentation\\appsettings.json",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Presentation\\appsettings.json",
+              "RelativeToolTip": "Mailbox.Presentation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-17T21:02:30.997Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Mailbox.Presentation",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Presentation\\Mailbox.Presentation.csproj",
+              "RelativeDocumentMoniker": "Mailbox.Presentation\\Mailbox.Presentation.csproj",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Presentation\\Mailbox.Presentation.csproj",
+              "RelativeToolTip": "Mailbox.Presentation\\Mailbox.Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-17T20:18:35.814Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Mailbox.Presentation"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Data\\Class1.cs",
+              "RelativeDocumentMoniker": "Mailbox.Data\\Class1.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Data\\Class1.cs",
+              "RelativeToolTip": "Mailbox.Data\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:16:32.483Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mailbox.Domain",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Domain\\Mailbox.Domain.csproj",
+              "RelativeDocumentMoniker": "Mailbox.Domain\\Mailbox.Domain.csproj",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Domain\\Mailbox.Domain.csproj",
+              "RelativeToolTip": "Mailbox.Domain\\Mailbox.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-17T20:18:22.23Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Mailbox.Domain"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Mailbox.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Domain\\Class1.cs",
+              "RelativeToolTip": "Mailbox.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:16:50.862Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Mailbox.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\source\\repos\\Mailbox\\Mailbox.Presentation\\Program.cs",
+              "RelativeToolTip": "Mailbox.Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:11:09.314Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
