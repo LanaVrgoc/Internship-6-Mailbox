@@ -11,10 +11,4 @@
     <ProjectReference Include="..\Mailbox.Domain\Mailbox.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Actions\Items\" />
-    <Folder Include="Actions\Lists\" />
-    <Folder Include="Factories\" />
-  </ItemGroup>
-
 </Project>
