@@ -1,7 +1,7 @@
 ﻿using Mailbox.Presentation.Helpers;
 using Mailbox.Presentation.Interfaces;
 
-namespace TodoApp.Presentation.Menus;
+namespace Mailbox.Presentation.Menus;
 
 public abstract class BaseMenu
 {

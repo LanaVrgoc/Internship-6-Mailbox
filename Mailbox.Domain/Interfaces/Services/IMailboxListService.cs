@@ -3,7 +3,7 @@ using Mailbox.Data.Entities;
 
 namespace Mailbox.Domain.Interfaces.Services;
 
-public interface ITodoListService
+public interface IMailboxListService
 {
     ResponseResult CreateList(string name);
     IEnumerable<MailboxList> GetActiveLists();
