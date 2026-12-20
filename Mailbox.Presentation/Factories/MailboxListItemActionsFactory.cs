@@ -6,7 +6,7 @@ using Mailbox.Presentation.Menus;
 
 namespace Mailbox.Presentation.Factories;
 
-public static class TodoListItemActionsFactory
+public static class MailboxListItemActionsFactory
 {
     public static Dictionary<string, IMenuAction> Create(IMailboxListService mailboxListService, int listId)
     {
