@@ -15,9 +15,6 @@
     <Folder Include="Actions\Items\" />
     <Folder Include="Actions\Lists\" />
     <Folder Include="Factories\" />
-    <Folder Include="Helpers\" />
-    <Folder Include="Interfaces\" />
-    <Folder Include="Menus\" />
   </ItemGroup>
 
 </Project>
