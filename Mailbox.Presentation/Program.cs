@@ -1,10 +1,16 @@
-﻿namespace Mailbox.Presentation
+﻿using Mailbox.Data.Entities;
+
+namespace Mailbox.Presentation
 {
     internal class Program
     {
-        static void Main(string[] args)
+        static List<User> users = new List<User>();
+
+        static void Main()
         {
-            Console.WriteLine("Hello, World!");
+            Console.Clear();
+            Console.WriteLine("PROBA");
         }
+        
     }
 }

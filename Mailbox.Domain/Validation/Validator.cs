@@ -1,6 +1,6 @@
 ﻿namespace Mailbox.Domain.Validation;
 
-public static class Validator
+public abstract class Validator
 {
     public static bool IsNotEmpty(string input) => !string.IsNullOrWhiteSpace(input);
 
