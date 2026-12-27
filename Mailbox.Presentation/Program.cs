@@ -1,12 +1,13 @@
 ﻿using Mailbox.Data.Entities;
 using Mailbox.Presentation.Actions.Auth;
 using Mailbox.Presentation.Actions.Items;
+using Mailbox.Presentation.Menus;
 
 namespace Mailbox.Presentation
 {
     internal class Program
     {
-        static List<User> users = new List<User>();
+        static public List<User> users = new List<User>();
 
         static void Main()
         {
@@ -15,6 +16,9 @@ namespace Mailbox.Presentation
 
             RegisterUser.Execute(users);
             LoginUser.Execute(users);
+
+            MainMenuTemp mainMenu = new MainMenuTemp();
+            mainMenu.Show();
         }
         
     }

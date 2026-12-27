@@ -7,7 +7,7 @@ namespace Mailbox.Presentation.Actions.Auth
     {
         public static void Execute(List<User> users)
         {
-            Console.Clear();
+            //Console.Clear();
             Console.WriteLine("Login User");
             Console.WriteLine("---------");
             Console.Write("Email: ");

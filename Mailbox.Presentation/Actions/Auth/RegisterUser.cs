@@ -8,7 +8,7 @@ namespace Mailbox.Presentation.Actions.Items
     {
         public static void Execute(List<User> users)
         {
-            Console.Clear();
+            //Console.Clear();
             Console.WriteLine("Add User");
             Console.WriteLine("---------");
             Console.Write("First Name: ");
@@ -42,19 +42,6 @@ namespace Mailbox.Presentation.Actions.Items
 
             User user = new User(firstName, lastName, email, password);
 
-            /*
-            var validationResult = UserValidator.Validate(user);
-            if (!validationResult.IsValid)
-            {
-                Console.WriteLine("User validation failed:");
-                foreach (var error in validationResult.Errors)
-                {
-                    Console.WriteLine($"- {error}");
-                }
-                return;
-            }
-
-            */
             users.Add(user);
             Console.WriteLine("User added successfully!");
 

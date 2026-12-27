@@ -1,24 +1,17 @@
-﻿namespace Mailbox.Data.Entities;
+﻿using Mailbox.Data.Enums;
+
+namespace Mailbox.Data.Entities;
 
 public class User : BaseEntity
 {
     public string FirstName { get; set; } = null!;
     public string LastName { get; set; } = null!;
 
-    private string _email = null!;
-    private string _password = null!;
+    public string Email { get; set; } = null!;
+    public string Password { get; set; } = null!;
+    public UserRole Role { get; set; } = UserRole.User;
+    public bool IsAdmin => Role == UserRole.Admin;
 
-    public string Email
-    {
-        get => _email;
-        set => _email = value.ToLowerInvariant();
-    }
-
-    public string Password
-    {
-        get => _password;
-        set => _password = value;
-    }
 
     public User(string firstName, string lastName, string email, string password)
     {
