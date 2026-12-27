@@ -2,12 +2,15 @@
 
 public class MailboxItem : BaseEntity
 {
-    public string Title { get; set; } = null!;
-    public string? Description { get; set; }
-    public bool IsComplete { get; set; }
+    public bool IsRead { get; set; }
+    public bool IsStarred { get; set; }
 
-    public DateTime? DueDate { get; set; }
+    public int MessageId { get; set; }
+    public Message Message { get; set; } = null!;
 
-    public int MailboxItemId { get; set; }
-    public MailboxList MailboxList { get; set; } = null!;
+    public int UserId { get; set; }
+    public User User { get; set; } = null!;
+
+    public int FolderId { get; set; }
+    public Folder Folder { get; set; } = null!;
 }
