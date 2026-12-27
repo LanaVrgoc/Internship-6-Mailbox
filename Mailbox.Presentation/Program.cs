@@ -1,4 +1,6 @@
 ﻿using Mailbox.Data.Entities;
+using Mailbox.Presentation.Actions.Auth;
+using Mailbox.Presentation.Actions.Items;
 
 namespace Mailbox.Presentation
 {
@@ -10,6 +12,9 @@ namespace Mailbox.Presentation
         {
             Console.Clear();
             Console.WriteLine("PROBA");
+
+            RegisterUser.Execute(users);
+            LoginUser.Execute(users);
         }
         
     }
