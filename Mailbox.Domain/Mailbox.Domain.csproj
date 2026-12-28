@@ -13,6 +13,7 @@
   <ItemGroup>
     <Folder Include="Factories\" />
     <Folder Include="Interfaces\Repositories\" />
+    <Folder Include="Interfaces\Services\" />
     <Folder Include="Repositories\" />
   </ItemGroup>
 

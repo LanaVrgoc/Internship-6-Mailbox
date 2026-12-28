@@ -17,8 +17,6 @@ namespace Mailbox.Presentation
             RegisterUser.Execute(users);
             LoginUser.Execute(users);
 
-            MainMenuTemp mainMenu = new MainMenuTemp();
-            mainMenu.Show();
         }
         
     }
