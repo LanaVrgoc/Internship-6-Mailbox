@@ -1,10 +1,13 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
+using Mailbox.Data.Entities;
 
-namespace Mailbox.Domain.Interfaces.Services
+namespace Mailbox.Domain.Interfaces.Services;
+public interface IUserSession
 {
-    internal class IUserSession
-    {
-    }
+    User? CurrentUser { get; }
+    bool IsLoggedIn { get; }
+
+    User RequireUser();
+    void Login(User user);
+    void Logout();
 }
