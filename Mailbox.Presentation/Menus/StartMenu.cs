@@ -3,7 +3,8 @@ using Mailbox.Presentation.Factories;
 using Mailbox.Presentation.Interfaces;
 
 namespace Mailbox.Presentation.Menus;
-public class StartMenu
+
+public class StartMenu : BaseMenu
 {
     private readonly AppServices _services;
 
@@ -11,4 +12,7 @@ public class StartMenu
     {
         _services = services;
     }
+    protected override string Title => "MAILBOX - Dobrodošli";
+    protected override IReadOnlyDictionary<string, IMenuAction> BuildOptions() =>
+        StartMenuActionsFactory.Create(_services);
 }

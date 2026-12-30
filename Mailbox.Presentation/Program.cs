@@ -1,19 +1,28 @@
-﻿using Mailbox.Data.Entities;
+﻿using System.Text;
+using Mailbox.Data;
 using Mailbox.Domain.Factories;
-using Mailbox.Presentation.Actions.Auth;
-using Mailbox.Presentation.Actions.Items;
-using Mailbox.Presentation.Menus;
+using Mailbox.Presentation.Factories;
+using Mailbox.Presentation.Helpers;
 
 namespace Mailbox.Presentation
 {
-    public class Program
+    internal class Program
     {
-        static public List<User> users = new List<User>();
-
+        //static public List<User> users = new List<User>();
         static void Main()
         {
             Console.Clear();
             Console.WriteLine("PROBA");
+            AppServices services = null;
+
+            MenuFactory.Initialize(services);
+
+            while (true)
+            {
+                MenuFactory.CreateStartMenu().Run();
+                if (!services.Session.IsLoggedIn)
+                    break;
+            }
         }
         
     }

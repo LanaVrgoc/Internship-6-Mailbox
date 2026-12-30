@@ -6,7 +6,7 @@ namespace Mailbox.Presentation.Menus;
 public abstract class BaseMenu
 {
     protected abstract string Title { get; }
-    protected abstract Dictionary<string, IMenuAction> BuildOptions();
+    protected abstract IReadOnlyDictionary<string, IMenuAction> BuildOptions();
 
     public void Run()
     {

@@ -12,5 +12,5 @@ public class MenuOptions
         return this;
     }
 
-    public Dictionary<string, IMenuAction> Build() => _options;
+    public IReadOnlyDictionary<string, IMenuAction> Build() => _options;
 }
