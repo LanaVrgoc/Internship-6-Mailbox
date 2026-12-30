@@ -1,5 +1,4 @@
-﻿using Mailbox.Data.Entities;
-using Mailbox.Domain.Factories;
+﻿using Mailbox.Domain.Factories;
 using Mailbox.Domain.Services;
 using Mailbox.Domain.Validation;
 using Mailbox.Presentation.Helpers;
