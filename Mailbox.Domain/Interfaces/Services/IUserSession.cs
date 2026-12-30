@@ -4,10 +4,11 @@ using Mailbox.Data.Entities;
 namespace Mailbox.Domain.Interfaces.Services;
 public interface IUserSession
 {
-    User? CurrentUser { get; }
-    bool IsLoggedIn { get; }
+    public User? CurrentUser { get; set; }
+    public bool IsLoggedIn => CurrentUser is not null;
 
-    User RequireUser();
-    void Login(User user);
-    void Logout();
+    public User RequireUser() =>
+        CurrentUser ?? throw new InvalidOperationException("Korisnik nije prijavljen.");
+    public void Login(User user) => CurrentUser = user;
+    public void Logout() => CurrentUser = null;
 }

@@ -22,4 +22,6 @@ public abstract class EmailValidator : Validator
         return !existingEmails.Contains(email);
     }
 
+    public static string NormalizeEmail(string email) => email.Trim().ToLowerInvariant();
+
 }

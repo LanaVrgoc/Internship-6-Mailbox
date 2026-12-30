@@ -7,17 +7,15 @@ public sealed class ResponseResult
     public ResponseResultType Type { get; }
     public string Message { get; }
     public bool IsSuccess => Type == ResponseResultType.Success;
-
     private ResponseResult(ResponseResultType type, string message)
     {
         Type = type;
         Message = message;
     }
-
     public static ResponseResult Success(string message) => new(ResponseResultType.Success, message);
-
+    public static ResponseResult Valid() => Success(string.Empty);
     public static ResponseResult Error(ResponseResultType type, string message) => new(type, message);
-
+    public static ResponseResult ValidationError(string message) => Error(ResponseResultType.ValidationError, message);
     public static ResponseResult FromRepository(ResponseResultType repositoryResult, string successMessage) =>
         repositoryResult switch
         {

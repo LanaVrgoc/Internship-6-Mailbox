@@ -14,7 +14,7 @@ public abstract class BaseMenu
 
         while (true)
         {
-            Console.Clear();
+            //Console.Clear();
             Console.WriteLine($"=== {Title} ===");
 
             foreach (var (key, action) in options)
