@@ -20,6 +20,5 @@ public static class CaptchaGenerator
 
         return new string(chars.OrderBy(_ => RandomNumberGenerator.GetInt32(int.MaxValue)).ToArray());
     }
-
     private static char Pick(string source) => source[RandomNumberGenerator.GetInt32(source.Length)];
 }

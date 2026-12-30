@@ -13,7 +13,6 @@
 
   <ItemGroup>
     <Folder Include="Actions\Items\" />
-    <Folder Include="Factories\" />
   </ItemGroup>
 
 </Project>
