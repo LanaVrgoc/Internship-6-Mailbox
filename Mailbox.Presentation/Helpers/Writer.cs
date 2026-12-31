@@ -19,6 +19,8 @@ public static class Writer
 
     public static void Warning(string message) => Line(message, ConsoleColor.Yellow);
 
+    public static void Hint(string message) => Line(message, ConsoleColor.DarkGray);
+
     public static void Title(string title)
     {
         Info(title);
