@@ -4,25 +4,25 @@ namespace Mailbox.Presentation.Helpers;
 
 public static class Writer
 {
-    public static void Info(string message)
+
+    public static void Line(string message, ConsoleColor color)
     {
-        Console.ForegroundColor = ConsoleColor.Cyan;
+        Console.ForegroundColor = color;
         Console.WriteLine(message);
         Console.ResetColor();
     }
+    public static void Info(string message) => Line(message, ConsoleColor.Cyan);
 
-    public static void Success(string message)
-    {
-        Console.ForegroundColor = ConsoleColor.Green;
-        Console.WriteLine(message);
-        Console.ResetColor();
-    }
+    public static void Success(string message) => Line(message, ConsoleColor.Green);
 
-    public static void Error(string message)
+    public static void Error(string message) => Line(message, ConsoleColor.Red);
+
+    public static void Warning(string message) => Line(message, ConsoleColor.Yellow);
+
+    public static void Title(string title)
     {
-        Console.ForegroundColor = ConsoleColor.Red;
-        Console.WriteLine(message);
-        Console.ResetColor();
+        Info(title);
+        Info(new string('=', Math.Max(title.Length, 24)));
     }
 
     public static void Result(ResponseResult result)

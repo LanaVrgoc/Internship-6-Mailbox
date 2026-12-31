@@ -1,4 +1,6 @@
-﻿namespace Mailbox.Presentation.Helpers;
+﻿using Mailbox.Domain.Validation;
+
+namespace Mailbox.Presentation.Helpers;
 
 public static class Reader
 {
@@ -21,6 +23,19 @@ public static class Reader
         return input.Equals("y", StringComparison.OrdinalIgnoreCase);
     }
 
+    public static string? ReadValidated(string prompt, Func<string, ResponseResult> validate, bool allowExit = true)
+    {
+        while (true)
+        {
+            var input = ReadInput(prompt);
+
+            var result = validate(input);
+            if (result.IsSuccess)
+                return input;
+
+            Writer.Error(result.Message);
+        }
+    }
     public static void PressAnyKey()
     {
         Console.WriteLine("\nPress any key to continue...");

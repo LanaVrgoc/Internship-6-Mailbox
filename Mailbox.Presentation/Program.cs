@@ -10,11 +10,9 @@ namespace Mailbox.Presentation
 {
     internal class Program
     {
-        //static public List<User> users = new List<User>();
         static void Main()
         {
             Console.Clear();
-            Console.WriteLine("PROBA");
 
             var userSession = new UserSession();
             var userRepository = new InMemoryUserRepository();
