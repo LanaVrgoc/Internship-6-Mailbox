@@ -8,6 +8,9 @@ public abstract class BaseMenu
     protected abstract string Title { get; }
     protected abstract IReadOnlyDictionary<string, IMenuAction> BuildOptions();
 
+    protected virtual void Refresh() { }
+    protected virtual void RenderHeader() { }
+
     public void Run()
     {
         var options = BuildOptions();
