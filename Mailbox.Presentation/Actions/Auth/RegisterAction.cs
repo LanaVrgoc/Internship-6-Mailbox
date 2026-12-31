@@ -57,8 +57,12 @@ namespace Mailbox.Presentation.Actions.Items
             var result = _services.Auth.Register(firstName, lastName, email, password, confirmPassword);
             Writer.Result(result);
 
-            Console.WriteLine("Korisnik dodan uspješno!");
-            return true;
+            if (result.IsSuccess)
+            {
+                Console.WriteLine("Korisnik dodan uspješno!");
+                Reader.PressAnyKey();
+            }
+            return false;
         }
     }
 }

@@ -10,8 +10,4 @@
     <ProjectReference Include="..\Mailbox.Data\Mailbox.Data.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Repositories\" />
-  </ItemGroup>
-
 </Project>

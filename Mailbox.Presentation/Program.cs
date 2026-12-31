@@ -1,8 +1,10 @@
-﻿using System.Text;
-using Mailbox.Data;
+﻿using Mailbox.Data;
 using Mailbox.Domain.Factories;
+using Mailbox.Domain.Repositories;
+using Mailbox.Domain.Services;
 using Mailbox.Presentation.Factories;
 using Mailbox.Presentation.Helpers;
+using System.Text;
 
 namespace Mailbox.Presentation
 {
@@ -13,7 +15,15 @@ namespace Mailbox.Presentation
         {
             Console.Clear();
             Console.WriteLine("PROBA");
-            AppServices services = null;
+
+            var userSession = new UserSession();
+            var userRepository = new InMemoryUserRepository();
+            var authService = new AuthService(userRepository, userSession);
+            var folderService = new FolderService(userRepository);
+            var mailService = new MailService(userRepository);
+
+            var services = new AppServices(userSession, authService, folderService, mailService);
+
 
             MenuFactory.Initialize(services);
 

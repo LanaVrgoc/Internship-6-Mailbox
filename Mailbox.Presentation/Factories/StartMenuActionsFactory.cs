@@ -14,7 +14,7 @@ public static class StartMenuActionsFactory
         return new MenuOptions()
             .AddOption("1", new LoginAction(services))
             .AddOption("2", new RegisterAction(services))
-            .AddOption("0", new ExitAction("Izlaz iz aplikacije"))
+            .AddOption("0", new ExitAction(services, "Izlaz iz aplikacije"))
             .Build();
     }
 }
