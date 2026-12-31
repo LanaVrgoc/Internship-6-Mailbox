@@ -15,4 +15,10 @@ public static class MenuFactory
 
     public static BaseMenu CreateStartMenu() =>
         new StartMenu(_services);
+
+    public static BaseMenu CreateMailMenu(int messageId) =>
+        new MailMenu(_services, messageId);
+
+    public static MoveMailMenu CreateMoveMailMenu(MailDetails mail) =>
+        new(_services, mail);
 }
