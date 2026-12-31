@@ -35,7 +35,7 @@ public class MyMailsAction : IMenuAction
                 Console.WriteLine($"{i + 1}. {Describe(summaries[i])}");
 
             Console.WriteLine();
-            Writer.Hint("Mapa se bira upisom rednog broja. K = prozor za komande (stvori/izbriši mapu). 0 = povratak.");
+            Writer.Hint("Mapa se bira upisom rednog broja. 0 = povratak.");
 
             if (notice is not null)
             {
@@ -60,7 +60,7 @@ public class MyMailsAction : IMenuAction
                 continue;
             }
 
-            notice = $"Neispravan unos '{input}'. Upiši redni broj mape od 1 do {summaries.Count}, K ili 0.";
+            notice = $"Neispravan unos '{input}'. Upiši redni broj mape od 1 do {summaries.Count} ili 0.";
             noticeIsError = true;
         }
     }
