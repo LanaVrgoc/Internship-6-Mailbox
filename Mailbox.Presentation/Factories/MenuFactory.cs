@@ -15,6 +15,8 @@ public static class MenuFactory
 
     public static BaseMenu CreateStartMenu() =>
         new StartMenu(_services);
+    public static BaseMenu CreateMainMenu() =>
+        new MainMenu(_services);
 
     public static BaseMenu CreateMailMenu(int messageId) =>
         new MailMenu(_services, messageId);

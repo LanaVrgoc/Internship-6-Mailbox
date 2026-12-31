@@ -18,6 +18,7 @@ public class MailMenu : BaseMenu
     }
 
     protected override string Title => $"Mail #{_messageId}";
+    protected override bool ShouldClose => _mail is null;
 
     protected override void Refresh() =>
         _mail = _services.Mail.OpenMail(_services.Session.RequireUser().Id, _messageId);

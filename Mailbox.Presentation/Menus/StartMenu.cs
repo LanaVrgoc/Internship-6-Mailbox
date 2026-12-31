@@ -13,6 +13,7 @@ public class StartMenu : BaseMenu
         _services = services;
     }
     protected override string Title => "MAILBOX - Dobrodošli";
+    protected override bool AllowEscape => false;
     protected override IReadOnlyDictionary<string, IMenuAction> BuildOptions() =>
         StartMenuActionsFactory.Create(_services);
 }

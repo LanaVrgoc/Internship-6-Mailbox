@@ -30,6 +30,7 @@ namespace Mailbox.Presentation
                 MenuFactory.CreateStartMenu().Run();
                 if (!services.Session.IsLoggedIn)
                     break;
+                MenuFactory.CreateMainMenu().Run();
             }
         }
         

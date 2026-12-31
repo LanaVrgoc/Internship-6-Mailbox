@@ -7,7 +7,10 @@ public abstract class BaseMenu
 {
     protected abstract string Title { get; }
     protected abstract IReadOnlyDictionary<string, IMenuAction> BuildOptions();
+    protected virtual bool AllowEscape => true;
+    protected virtual bool IsRoot => false;
 
+    protected virtual bool ShouldClose => false;
     protected virtual void Refresh() { }
     protected virtual void RenderHeader() { }
 
